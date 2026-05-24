@@ -2,7 +2,7 @@
 "That's Some Poor Chess Play From Player_8." [Cause Of Death : Springer]
 "Kolóna Teach Player_2 How To Count, But Player_2 Didn't Care So Kolóna Give Player_2 A Detentions." [Cause Of Death : Kolóna]
 "Guardian Used Ranged Projectiles. It Is Very Effective Against Player_9." [Cause Of Death : Guardian]
-"Player_14 Got Nuked Into Oblivion." [Cause Of Death : ICBM]
+"Player_14 Got Nuked And Disintegrated In Place." [Cause Of Death : ICBM]
 "Player_3 Killed Baby. Wait, No, Baby Killed Player_3." [Cause Of Death : Voidbound Baby]
 "Player_4 Doesn't Care About Cadence, It Made Cadence Enraged To Player_4 And Killed It." [Cause Of Death : Cadence] 
 "Player_6 Didn't Fall Into The Void, Player_11 Did." [Cause Of Death : Void]
