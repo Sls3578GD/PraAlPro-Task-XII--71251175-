@@ -6,7 +6,7 @@
 "Player_7!!!! GET OUT OF MY WAY!!!!." [Cause Of Death : Scrapmaw]
 "It Seems Player_13 Forgot To Hit A Jump Pad, You Know There Was A Jump Pad Right Next To You, Right?" [Cause Of Death : Razorbloom]
 "There Is No Such Thing As NIL. You Must Be Hallucinating. Player_19 Was Never Here In The First Place." [Cause Of Death : NIL]
-"Player_18... Please... Stop Ringing Bell Like That, You Know He Doesn't Like That..." [Cause Of Death : Bell]
+"Player_18... Please... Stop Ringing Bell Like That, You Know Bell Doesn't Like That..." [Cause Of Death : Bell]
 "Player_16 Just Beaconed! ..Oh Wait, No, That's Mart." [Cause Of Death : Mart]
 "Player_23 Is Really Bad At Minesweeper." [Cause Of Death : Seamines]
 "Player_22 Died. Blame The Baby. Maybe Consider Not Picking Baby Next Time?" [Cause Of Death : Baby]
